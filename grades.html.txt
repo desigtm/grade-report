@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Grade Report - Ellucian</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background: #f7f7f7;
+margin: 0;
+padding: 20px;
+}
+.header {
+background: #460073;
+padding: 20px;
+color: white;
+}
+.header img {
+height: 40px;
+vertical-align: middle;
+}
+.container {
+background: white;
+padding: 30px;
+margin-top: 20px;
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h2 {
+margin-top: 0;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+th, td {
+border: 1px solid #cccccc;
+padding: 10px;
+text-align: left;
+}
+th {
+background: #e0e0e0;
+}
+.label {
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Ellucian_logo_white.svg" alt="Ellucian Logo">
+</div>
+
+<div class="container">
+<h2>Student Grade Report</h2>
+<p><span class="label">Student Name:</span> Destenie S. Pearson</p>
+<p><span class="label">Student ID:</span> 3046647</p>
+<p><span class="label">Program(s):</span> Med Assisting - Administrative/Clinical Medical Assisting</p>
+
+<h3>Summer 2025 (6/23/2025 – 7/31/2025)</h3>
+
+<table>
+<thead>
+<tr>
+<th>Course Section</th>
+<th>Title</th>
+<th>Credits</th>
+<th>Final Grade</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ANT-2-25551<br>6/23/2025 - 7/31/2025</td>
+<td>Cultural Anthro</td>
+<td>3</td>
+<td>A</td>
+</tr>
+<tr>
+<td>COMM-C1000-25502<br>6/23/2025 - 7/31/2025</td>
+<td>Public Speaking</td>
+<td>3</td>
+<td>B</td>
+</tr>
+<tr>
+<td>PSYC-9-25539<br>6/23/2025 - 7/31/2025</td>
+<td>Developmental Psychology</td>
+<td>3</td>
+<td><strong>B</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</body>
+</html>
